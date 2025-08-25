@@ -1,17 +1,25 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
 import reportWebVitals from './reportWebVitals';
+import Test  from './Test';
+import Header from './Header';
+import Sidebar from './Sidebar';
+import UseState from './UseState';
+import  Counter from './Counter';
+import UseStateArray from './UseStateArray';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
+  <div>
+    <Header />
+    <Sidebar/>    
+    <Test /> 
+     <UseState /> 
+    <UseStateArray /> 
+    <Counter/>
+  </div>
 );
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
+
+
 reportWebVitals();
